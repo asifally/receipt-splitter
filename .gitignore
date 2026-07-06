@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local storage files containing personal spending/mapping data
+mapping_history.json
+ledger.csv
+receipt-splitter.tar.gz
+
+# Operating system artifacts
+.DS_Store
